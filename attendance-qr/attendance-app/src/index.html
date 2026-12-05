@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نظام تسجيل الحضور</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <img class="logo" src="assets/logo.jpg" alt="شعار الجامعة">
+    <div>
+      <div class="brand-title">نظام تسجيل حضور الطلاب</div>
+      <div class="brand-sub">جامعة مدينة العلم — بغداد</div>
+    </div>
+  </div>
+  <div class="course-chip" id="courseChip" title="الكورس الحالي">لا يوجد كورس مفتوح</div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-view="lecture" class="active">تسجيل المحاضرة</button>
+  <button data-view="course">الكورس والطلاب</button>
+  <button data-view="settings">الإعدادات</button>
+</nav>
+
+<main id="main">
+  <section id="view-lecture" class="view"></section>
+  <section id="view-course" class="view" hidden></section>
+  <section id="view-settings" class="view" hidden></section>
+</main>
+
+<div class="credit" dir="ltr">© Dr.Yahya Hafedh</div>
+<div id="toasts" class="toasts"></div>
+<div id="modalRoot"></div>
+
+<script src="vendor/jsQR.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

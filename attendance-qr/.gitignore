@@ -1,0 +1,9 @@
+node_modules/
+target/
+dist/
+release/
+*.xlsx
+*.db
+*.db-wal
+*.db-shm
+~$*
